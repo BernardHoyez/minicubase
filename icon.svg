@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#0f1115"/>
+  <rect x="16" y="16" width="96" height="96" rx="12" fill="#161a21" stroke="#2a303c" stroke-width="2"/>
+  <!-- grid of 4 steps -->
+  <rect x="28" y="36" width="16" height="16" rx="3" fill="#4ade80"/>
+  <rect x="50" y="36" width="16" height="16" rx="3" fill="#2a303c"/>
+  <rect x="72" y="36" width="16" height="16" rx="3" fill="#4ade80"/>
+  <rect x="94" y="36" width="16" height="16" rx="3" fill="#2a303c"/>
+  <rect x="28" y="58" width="16" height="16" rx="3" fill="#2a303c"/>
+  <rect x="50" y="58" width="16" height="16" rx="3" fill="#f87171"/>
+  <rect x="72" y="58" width="16" height="16" rx="3" fill="#2a303c"/>
+  <rect x="94" y="58" width="16" height="16" rx="3" fill="#f87171"/>
+  <rect x="28" y="80" width="16" height="16" rx="3" fill="#fbbf24"/>
+  <rect x="50" y="80" width="16" height="16" rx="3" fill="#2a303c"/>
+  <rect x="72" y="80" width="16" height="16" rx="3" fill="#fbbf24"/>
+  <rect x="94" y="80" width="16" height="16" rx="3" fill="#2a303c"/>
+</svg>

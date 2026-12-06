@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1115" />
+  <meta name="description" content="minicubase — Séquenceur musical simple et professionnel" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>minicubase</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-mark">■</span>
+        <span class="logo-text">minicubase</span>
+      </div>
+      <div class="transport">
+        <button id="btn-play" class="btn btn-transport" title="Lecture / Pause (Espace)">
+          <span class="icon-play">▶</span>
+          <span class="icon-pause hidden">❚❚</span>
+        </button>
+        <button id="btn-stop" class="btn btn-transport" title="Stop">■</button>
+        <div class="tempo-control">
+          <label for="tempo">BPM</label>
+          <input type="number" id="tempo" min="40" max="240" value="120" />
+        </div>
+        <div class="position">
+          <span id="bar">1</span>.<span id="beat">1</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <input type="file" id="midi-file-input" accept=".mid,.midi,audio/midi,audio/x-midi" class="hidden" />
+        <button id="btn-import-midi" class="btn btn-ghost" title="Importer un fichier MIDI">Importer</button>
+        <button id="btn-export-midi" class="btn btn-ghost" title="Exporter le pattern en MIDI">Exporter</button>
+        <button id="btn-clear" class="btn btn-ghost" title="Effacer le pattern">Effacer</button>
+        <button id="btn-install" class="btn btn-ghost hidden" title="Installer l'application">Installer</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <aside class="track-labels">
+        <!-- généré dynamiquement -->
+      </aside>
+      <div class="sequencer-wrapper">
+        <div class="step-headers">
+          <!-- 1..16 -->
+        </div>
+        <div id="grid" class="grid">
+          <!-- cellules générées en JS -->
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="pattern-bar">
+        <span class="label">Pattern</span>
+        <div class="pattern-slots" id="pattern-slots">
+          <!-- A B C D -->
+        </div>
+        <button id="btn-save" class="btn btn-small" title="Sauvegarder le pattern actuel">Sauvegarder</button>
+      </div>
+      <div class="status" id="status">Prêt</div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
